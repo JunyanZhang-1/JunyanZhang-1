@@ -3,7 +3,7 @@
 
 ### Full-stack dreamer, part-time bug creator, full-time learner🤗
 
-- 🔭 I'm currently working on **Computer Vision & Generative AI 🎨👀(Where  vision meets imagination 🔮)**
+- 🔭 I'm currently working on **Computer Vision & Reinforcement Learning 🎨👀(Where  vision meets imagination 🔮)**
 
 - 🌱 I'm currently learning **to expand my DL and CV foundations into generative modeling, and now I am interested in reinforcement learning and generative AI technologies.👨‍💻.**
 

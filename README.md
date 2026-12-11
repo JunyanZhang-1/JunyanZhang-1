@@ -7,9 +7,7 @@
 
 - 🌱 I'm currently learning **to expand my DL and CV foundations into generative modeling, and now I am interested in reinforcement learning and generative AI technologies.👨‍💻.**
 
-- 👯 I'm looking to collaborate on **Open-source contributions in the PyTorch/Hugging Face ecosystem and Anything visual, generative, and slightly ambitious 🚀**
-
-- 🤝 I'm looking for help with **Growing from "can implement papers" to "can ask original questions", Finding mentors or collaborators in generative vision research and Building research taste (seeking guidance on direction)🤗.**
+- 👯 I'm looking to collaborate on **Open-source contributions in the PyTorch/Hugging Face ecosystem and Anything visual, agentic, and slightly ambitious 🚀**
 
 - 💬 Ask me about **Anything at the vision & generation intersection — I may not have all answers, but I have thoughts💡.**
 

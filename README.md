@@ -1,21 +1,26 @@
-# Hi 👋, I'm Junyan Zhang
+<h1 align="center">✦ Hi 👋, I'm Junyan Zhang ✦</h1>
 
 
-### Full-stack dreamer, part-time bug creator, full-time learner🤗
+<p align="center"><em>Full-stack dreamer, part-time bug creator, full-time learner 🤗</em></p>
+<p align="center"><strong>👁️ Computer Vision &nbsp; · &nbsp; 🧭 Reinforcement Learning</strong></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2600&pause=1200&color=5B7FA3&center=true&vCenter=true&width=480&height=45&lines=perceive+%E2%86%92+learn+%E2%86%92+act" alt="perceive → learn → act" /></p>
 
-- 🔭 I'm currently working on **Computer Vision & Reinforcement Learning 🎨👀(Where  vision meets imagination 🔮)**
+<div style="margin-top:10px; font-size:.93rem; line-height:1.75; color:var(--text-muted)">
+  
+  **✨ Where perception meets action:** I'm currently working on **Computer Vision & Reinforcement Learning**. Building on my background in deep learning and computer vision, I'm deepening my exploration of reinforcement learning and **generative modeling**. I'm curious about the interplay between perception and decision-making: how an agent can see its environment, learn from experience, and take useful actions. I enjoy exploring how visual representations help machines understand a scene, and how agents learn better decisions through interaction and feedback.
+  
+  I'm looking to collaborate on **open-source contributions in the PyTorch/Hugging Face ecosystem** and anything visual, agentic, and slightly ambitious 🚀. Ask me about **Computer Vision & Reinforcement Learning** — I may not have all the answers, but I have thoughts 💡.
+  
+  </div>
 
-- 🌱 I'm currently learning **to expand my DL and CV foundations into generative modeling, and now I am interested in reinforcement learning and generative AI technologies.👨‍💻.**
+**⚡ Beyond the screen:** Fun fact: I look like I have everything under control, but internally I'm rehearsing what to say when the waiter says "enjoy your meal" 😂. I am interested in sports, such as running and swimming 😎.
 
-- 👯 I'm looking to collaborate on **Open-source contributions in the PyTorch/Hugging Face ecosystem and Anything visual, agentic, and slightly ambitious 🚀**
-
-- 💬 Ask me about **Anything at the vision & generation intersection — I may not have all answers, but I have thoughts💡.**
-
-- 📫 How to reach me **junyanzhang.jy@gmail.com**
-
-- ⚡ Fun fact **I look like I have everything under control, but internally I'm rehearsing what to say when the waiter says "enjoy your meal"😳.And I am interested in sports, such as running and swimming.😊**
 
 <h3 align="left">Connect with me:</h3>
+
+Reach me at **junyanzhang.jy@gmail.com**.
+
+
 <p align="left">
 <a href="https://github.com/JunyanZhang-1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="JunyanZhang-1" height="30" width="40" /></a>
 <a href="https://github.com/JunyanZhang-1/JunyanZhang-1/blob/main/assets/wechat-qr.png" target="blank">

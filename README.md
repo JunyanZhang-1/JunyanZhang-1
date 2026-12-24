@@ -7,14 +7,16 @@
 
 <div style="margin-top:10px; font-size:.93rem; line-height:1.75; color:var(--text-muted)">
   
-  **✨ Where perception meets action:** I'm currently working on **Computer Vision & Reinforcement Learning**. Building on my background in deep learning and computer vision, I'm deepening my exploration of reinforcement learning and **generative modeling**. I'm curious about the interplay between perception and decision-making: how an agent can see its environment, learn from experience, and take useful actions. I enjoy exploring how visual representations help machines understand a scene, and how agents learn better decisions through interaction and feedback.
-  
+  ✨ **Where perception meets action:** I'm currently working on **Computer Vision & Reinforcement Learning**. Building on my background in deep learning and computer vision, I'm deepening my exploration of reinforcement learning and **generative modeling**. My current research explores **lifelong person re-identification** and **reinforcement-learning-assisted optimization**: how can a visual recognition system learn from new domains and identities without losing what it has already learned? I am interested in continual visual representation learning, global and local features, selective knowledge distillation, and parameter-efficient adaptation, especially the balance between stability and plasticity as data changes. I am also drawn to multi-objective optimization: how can gradient information reveal conflicts among learning objectives, and how might an intelligent agent use feedback to help balance them during training? I am particularly curious about reinforcement learning as an auxiliary decision-making mechanism that can help make training adaptive.  More broadly, my interests include representation learning and domain generalization — understanding what makes visual knowledge transferable beyond the conditions in which it was learned — and generative models as a way to study structure and uncertainty in data. I enjoy tracing a research question from its assumptions and mathematical reasoning through implementation and careful experiments, looking beyond a single benchmark to understand why a method works, where it fails, and what it can teach us. My goal is to connect perceptual understanding with intelligent action while developing systems that are better understood, more reliable, and adaptable.
+    
   I'm looking to collaborate on **open-source contributions in the PyTorch/Hugging Face ecosystem** and anything visual, agentic, and slightly ambitious 🚀. Ask me about **Computer Vision & Reinforcement Learning** — I may not have all the answers, but I have thoughts 💡.
   
   </div>
 
 **⚡ Beyond the screen:** Fun fact: I look like I have everything under control, but internally I'm rehearsing what to say when the waiter says "enjoy your meal" 😂. I am interested in sports, such as running and swimming 😎.
 ![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FJunyanZhang-1&countColor=%23263759&style=plastic)
+
+![Computer Vision](https://img.shields.io/badge/Focus-Computer%20Vision-5B7FA3?style=plastic) ![Reinforcement Learning](https://img.shields.io/badge/Focus-Reinforcement%20Learning-6C63A8?style=plastic) ![Generative Models](https://img.shields.io/badge/Exploring-Generative%20Models-3A8C82?style=plastic) ![Open Source](https://img.shields.io/badge/Collaboration-Open%20Source-E3895B?style=plastic)
 
 <h3 align="left">Connect with me:</h3>
 

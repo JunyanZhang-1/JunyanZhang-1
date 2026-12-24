@@ -14,7 +14,7 @@
   </div>
 
 **⚡ Beyond the screen:** Fun fact: I look like I have everything under control, but internally I'm rehearsing what to say when the waiter says "enjoy your meal" 😂. I am interested in sports, such as running and swimming 😎.
-
+![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FJunyanZhang-1&countColor=%23263759&style=plastic)
 
 <h3 align="left">Connect with me:</h3>
 

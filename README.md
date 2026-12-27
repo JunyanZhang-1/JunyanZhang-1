@@ -13,7 +13,7 @@
   
   </div>
 
-**⚡ Beyond the screen:** Fun fact: I look like I have everything under control, but internally I'm rehearsing what to say when the waiter says "enjoy your meal" 😂. I am interested in sports, such as running and swimming 😎.
+**⚡ Beyond the screen:** Fun fact: I look like I have everything under control, but internally I'm rehearsing what to say when the waiter says "enjoy your meal" 😂. And I am interested in sports, such as running and swimming 😎.
 ![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FJunyanZhang-1&countColor=%23263759&style=plastic)
 
 ![Computer Vision](https://img.shields.io/badge/Focus-Computer%20Vision-5B7FA3?style=plastic) ![Reinforcement Learning](https://img.shields.io/badge/Focus-Reinforcement%20Learning-6C63A8?style=plastic) ![Generative Models](https://img.shields.io/badge/Exploring-Generative%20Models-3A8C82?style=plastic) ![Open Source](https://img.shields.io/badge/Collaboration-Open%20Source-E3895B?style=plastic)
